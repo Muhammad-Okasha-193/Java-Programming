@@ -1,0 +1,7 @@
+1. Install JDK 17 or newer.
+2. Extract this ZIP file.
+3. Open the extracted folder in VS Code or IntelliJ IDEA.
+4. Open a terminal in the folder containing a Java file.
+5. Compile with: javac FileName.java
+6. Run with: java FileName
+Run one file at a time. The file name matches the public class name.
